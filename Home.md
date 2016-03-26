@@ -22,7 +22,7 @@ shadowsocks-server:
 `cat /etc/shadowsocks-client.json`
 
     {
-    "server":"server_ip_address",
+    "server":"the-same-server-ip",
     "server_port":your-port-number,
     "local_address": "127.0.0.1", # bind address:127.0.0.0  0.0.0.0
     "local_port":1080,
