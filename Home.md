@@ -15,8 +15,8 @@ shadowsocks-server:
 	    ...
 	    "port_numbern":"passwdn"
         },
-       "timeout":300,
-       "method":"aes-256-cfb"
+        "timeout":300,
+        "method":"aes-256-cfb"
      }
 
 
@@ -32,4 +32,4 @@ shadowsocks-server:
     "method":"aes-256-cfb",
     "fast_open": false,
     "workers": 2
-}
+    }
