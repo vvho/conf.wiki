@@ -7,8 +7,7 @@ shadowsocks-server:
     {
        "server":"your-server-ip",
        "local_port":1080,
-       "port_password":
-        {
+       "port_password": {
 	    "port_number1":"passwd1",
 	    "port_number2":"passwd2",
 	    "port_number3":"passwd3",
